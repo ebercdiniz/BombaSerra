@@ -223,7 +223,7 @@ def set_mode(request):
     obj.mode = mode
 
     if mode == "eber":
-        obj.manual_until = timezone.now() + timedelta(hours=1)
+        obj.manual_until = timezone.now() + timedelta(minutes=30)
     else:
         obj.manual_until = None
 
